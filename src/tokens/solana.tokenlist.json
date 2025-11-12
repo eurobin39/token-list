@@ -184615,6 +184615,18 @@
       "tags": [
         "social-token"
       ]
+    },
+    {
+      "chainId": 101,
+      "address": "2eG3tmGcHPTwFrw21nitCSufse4HMcmmdDtSYGtTrWFL",
+      "symbol": "QTS",
+      "name": "Quantious",
+      "decimals": 6,
+      "logoURI": "https://raw.githubusercontent.com/eurobin39/Quantious/main/QTS.jpeg",
+      "tags": [
+        "utility-token",
+        "quantious"
+      ]
     }
   ],
   "version": {
